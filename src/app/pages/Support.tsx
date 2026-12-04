@@ -1,0 +1,5 @@
+import { useState } from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowUpRight } from 'lucide-react';
+import { FAQs,PageIntro } from '../components/Shared';
+export default function Support(){const[topic,setTopic]=useState('All');return <><PageIntro title="A little help goes a long way." text="Find your way around creating, settings, and results."/><section className="support-layout wrap"><aside><h2>Browse answers</h2><div className="topic-list" aria-label="Question categories">{['All','Creating','Video','Results'].map(t=><button key={t} aria-pressed={topic===t} onClick={()=>setTopic(t)}>{t}</button>)}</div><Link className="text-link" to="/contact">Contact<ArrowUpRight size={18}/></Link></aside><div className="support-questions" aria-live="polite"><FAQs topic={topic}/></div></section><section className="support-ending wrap"><h2>Want a closer look?</h2><p>Explore the app’s creation screens and history.</p><Link className="text-link" to="/app">See the app<ArrowUpRight size={18}/></Link></section></>}
