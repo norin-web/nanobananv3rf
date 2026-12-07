@@ -610,6 +610,14 @@ margin-bottom:24px}
 font-size:18px}
 .legal-body{
 max-width:72ch}
+.legal-body h2{
+font-size:clamp(24px,3vw,32px);
+line-height:1.25;
+margin:40px 0 18px}
+.legal-body p{
+white-space:pre-line;
+overflow-wrap:anywhere;
+margin-bottom:20px}
 .lightbox{
 position:fixed;
 max-width:min(760px,calc(100% - 32px));
